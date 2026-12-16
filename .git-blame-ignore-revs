@@ -1,0 +1,12 @@
+# reformatting commits which should be skipped by `git blame`
+# to use, have git 2.23 or above and call blame with `--ignore-revs-file`, or
+# configure the repository with with
+#
+#     git config blame.ignoreRevsFile .git-blame-ignore-revs
+#
+# In git 2.52 (2.53 on windows) this can be enabled globally, conditionally
+#
+#     git config --global blame.ignoreRevsFile ':(optional).git-blame-ignore-revs'
+
+# odoo/enterprise#125357: _rec_names_search list -> tuple
+9d297ae684086e807fddd51336ee9a99e430ad51

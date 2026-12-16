@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<odoo>
+    <template id="sign_itsme.sign_request_logs_user" inherit_id="sign.sign_request_logs_user">
+        <xpath expr="//t[@name='participant_extra_authentication']" position="inside">
+            <div t-if="sri.itsme_signer_name">
+                <t t-out="sri.itsme_signer_name"/>
+                <t t-if="sri.itsme_signer_birthdate" groups="sign.group_sign_manager">
+                    (<t t-out="format_date(sri.env, sri.itsme_signer_birthdate)"/>)
+                </t>
+            </div>
+        </xpath>
+    </template>
+</odoo>
